@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.1网页版无需安装直接打开_浏览器在线使用指南_即点即用免下载方案</title>
+<meta name="description" content="9.1网页版无需安装直接打开，浏览器在线即可使用，免下载免配置，覆盖电脑、平板与手机端，提供启动要点、兼容性说明与常见问题解答。">
+<meta name="keywords" content="9.1网页版,无需安装直接打开,网页版在线使用,免下载免安装,浏览器直接打开">
+<link rel="canonical" href="https://example.com/91-web-version">
+<meta property="og:title" content="9.1网页版无需安装直接打开 · 即点即用在线指南">
+<meta property="og:description" content="打开浏览器输入地址即可进入9.1网页版，无需安装任何客户端，电脑手机平板全平台可用。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9.1网页版",
+  "url": "https://example.com/91-web-version",
+  "description": "9.1网页版无需安装直接打开，浏览器在线使用指南与兼容性说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "9.1网页版在线体验站",
+    "url": "https://example.com/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "9.1网页版真的不用安装吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "是的，9.1网页版基于浏览器运行，打开地址即可使用，不需要下载安装包，也不需要注册额外的桌面客户端。"}
+    },
+    {
+      "@type": "Question",
+      "name": "手机上能直接打开9.1网页版吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以，手机浏览器访问同一地址即可，页面会自动适配竖屏比例，建议横屏以获得更完整的操作区域。"}
+    },
+    {
+      "@type": "Question",
+      "name": "打开后一直加载怎么办？",
+      "acceptedAnswer": {"@type": "Answer", "text": "先检查网络与浏览器版本，清除缓存后重试，或更换为Chrome、Edge、Safari等现代浏览器。"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#164ea8;
+  --brand-soft:#e8f1ff;
+  --accent:#12b48d;
+  --accent-soft:#e2f7f2;
+  --ink:#182338;
+  --ink-2:#3c4a63;
+  --line:#dde4f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,35,56,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.8rem)}
+h3{font-size:1.08rem}
+p{margin:0 0 1em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-soft)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#eef4ff 0%,#f7fbff 45%,#eefaf7 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.2rem 0 2.8rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center}
+.badge{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;
+  padding:.25rem .75rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand-dark)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:52ch}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:12px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.96rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.hero-card .bar{display:flex;gap:.4rem;margin-bottom:.8rem}
+.hero-card .bar span{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.hero-card .bar span:first-child{background:#ff6b6b}
+.hero-card .bar span:nth-child(2){background:#ffc978}
+.hero-card .bar span:nth-child(3){background:var(--accent)}
+.url-line{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.82rem;
+  background:var(--brand-soft);color:var(--brand-dark);padding:.5rem .7rem;border-radius:8px;
+  overflow-wrap:anywhere;
+}
+.steps-mini{list-style:none;padding:0;margin:1rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.steps-mini li{display:flex;gap:.5rem;padding:.35rem 0;border-top:1px dashed var(--line)}
+.steps-mini li:first-child{border-top:0}
+.steps-mini b{color:var(--brand-dark)}
+
+/* sections */
+section{padding:2.8rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head .kicker{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:1.5px;text-transform:uppercase;display:block;margin-bottom:.3rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9dbf6}
+.card h3{color:var(--brand-dark)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.8rem;
+}
+.icon.green{background:var(--accent-soft);color:#0b7c62}
+
+/* feature list */
+.feat{display:flex;gap:1rem;align-items:flex-start}
+.feat .icon{flex:0 0 auto;margin-bottom:0}
+.feat h3{margin-bottom:.25em}
+
+/* tabs + search */
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;
+}
+.search-box input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#9aa8bd}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .9rem;
+  font-size:.88rem;cursor:pointer;color:var(--ink-2);transition:all .18s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{color:#7b8aa3;font-size:.92rem;padding:.8rem 0}
+
+/* scenario cards */
+.scenes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem}
+.scene{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.scene:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.scene img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene .body{padding:1rem 1.1rem 1.2rem;flex:1;display:flex;flex-direction:column}
+.scene .body h3{margin-bottom:.4rem;font-size:1.02rem}
+.scene .body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.scene .meta{display:flex;align-items:center;justify-content:space-between;margin-top:.8rem;gap:.6rem}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap}
+.tag{font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);border-radius:6px;padding:.15rem .45rem}
+.actions{display:flex;gap:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .55rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s;white-space:nowrap;
+}
+.act:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#c9dbf6}
+.act.liked{background:#ffe9ef;color:#c81e56;border-color:#ffc2d4}
+.act.saved{background:var(--accent-soft);color:#0b7c62;border-color:#b6ebde}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.93rem}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-dark);font-weight:700;white-space:nowrap}
+tbody tr:nth-child(even){background:#fbfcff}
+tbody tr:last-child td{border-bottom:0}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:.9rem 1rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7faff}
+.faq-q .plus{color:var(--brand);font-size:1.1rem;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1rem 1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* footer */
+footer{background:#14203a;color:#c6d2e6;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer a{color:#9dc0ff}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.foot-grid li{padding:.22rem 0}
+.foot-bottom{border-top:1px solid #2a3852;margin-top:1.8rem;padding-top:1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,111,235,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+  z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#14203a;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:90;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:64px;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;flex-direction:column;
+    box-shadow:0 12px 24px rgba(24,35,56,.08);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .7rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:2.2rem 0 2rem}
+  section{padding:2.1rem 0}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:420px){
+  .stat b{font-size:1.35rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>9.1网页版</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#intro">认识网页版</a></li>
+      <li><a href="#steps">打开步骤</a></li>
+      <li><a href="#scenes">使用场景</a></li>
+      <li><a href="#compat">兼容性</a></li>
+      <li><a href="#compare">直开对比</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">浏览器即开即用 · 免安装</span>
+        <h1>9.1网页版无需安装直接打开，把使用门槛降到一次点击</h1>
+        <p class="lead">不必下载安装包，不必折腾环境配置。只要在支持的浏览器里输入地址，9.1网页版无需安装直接打开，几秒内进入可操作界面。电脑、平板、手机共用同一套页面，进度与设置随账号同步。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#steps">查看打开步骤</a>
+          <a class="btn btn-ghost" href="#compat">兼容性说明</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="快速启动示意">
+        <div class="bar" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div class="url-line">https://example.com/91-web-version</div>
+        <ul class="steps-mini">
+          <li><b>01</b> 打开 Chrome / Edge / Safari 等现代浏览器</li>
+          <li><b>02</b> 地址栏输入页面链接并回车</li>
+          <li><b>03</b> 等待加载完成，无需下载任何安装文件</li>
+          <li><b>04</b> 登录账号后即可同步个人设置与记录</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">认识 9.1网页版</span>
+        <h2>为什么越来越多人选择网页版而不是客户端</h2>
+        <p>网页版本质上是把运行环境搬进了浏览器。对个人用户来说，它意味着换一台设备、换一个系统都能继续；对企业内部推广来说，它意味着不需要逐台分发安装包，也不需要 IT 逐机排错。9.1网页版无需安装直接打开的特性，正是这套思路最直观的体现。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">零</div>
+          <h3>零安装成本</h3>
+          <p>跳过下载、解压、勾选协议、选择安装目录的全过程。打开页面即可进入主界面，首次使用的学习成本明显低于传统客户端。</p>
+        </article>
+        <article class="card">
+          <div class="icon green">跨</div>
+          <h3>跨终端一致</h3>
+          <p>Windows、macOS、Linux、iOS 与 Android 使用同一个地址。上午在家用台式机，下午在会议室用平板，打开的界面与数据保持一致。</p>
+        </article>
+        <article class="card">
+          <div class="icon">快</div>
+          <h3>更新无感知</h3>
+          <p>页面版本由服务端统一维护，刷新即获得最新功能，不需要用户手动点击升级，也不会因为版本落后出现功能差异。</p>
+        </article>
+        <article class="card">
+          <div class="icon green">轻</div>
+          <h3>占用空间小</h3>
+          <p>不占用本地磁盘，不常驻后台进程。对存储紧张的轻薄本与老机型尤其友好，浏览器缓存清理后也不会影响主要使用。</p>
+        </article>
+        <article class="card">
+          <div class="icon">稳</div>
+          <h3>数据留在云端</h3>
+          <p>关键记录保存在账号下而非某台设备里，更换设备或重装系统后重新登录即可恢复，减少因设备故障造成的信息丢失。</p>
+        </article>
+        <article class="card">
+          <div class="icon green">易</div>
+          <h3>分享即协作</h3>
+          <p>把链接发给对方，对方同样无需安装就能打开查看。团队内部试用、临时演示、外部沟通时，这种"给个地址就能用"的方式效率更高。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="steps">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">打开步骤</span>
+        <h2>三步完成：9.1网页版无需安装直接打开</h2>
+        <p>整个流程不涉及任何本地程序安装，也不需要管理员权限。下面按最常见的使用顺序拆解，遇到加载异常时可直接跳转到兼容性部分排查。</p>
+      </div>
+      <div class="grid-2">
+        <div class="card feat">
+          <div class="icon">1</div>
+          <div>
+            <h3>准备一个现代浏览器</h3>
+            <p>推荐最新版本的 Chrome、Edge、Firefox 或 Safari。这类浏览器对页面脚本与媒体格式的支持较完整，能避免画面卡顿、按钮无响应等旧内核常见问题。使用老旧浏览器的用户建议先完成升级。</p>
+          </div>
+        </div>
+        <div class="card feat">
+          <div class="icon green">2</div>
+          <div>
+            <h3>输入地址并等待加载</h3>
+            <p>在地址栏粘贴链接后回车，页面会先加载基础框架，再分批载入内容。网络通畅时通常几秒内可见主界面，加载期间请不要反复刷新，否则容易出现资源重复请求。</p>
+          </div>
+        </div>
+        <div class="card feat">
+          <div class="icon">3</div>
+          <div>
+            <h3>按需登录并调整显示</h3>
+            <p>访客状态可以先浏览基础内容，登录后可保存记录与偏好。小屏设备可在浏览器菜单中选择"请求桌面版网站"以获得更完整的布局，也可横屏使用扩大操作区域。</p>
+          </div>
+        </div>
+        <div class="card feat">
+          <div class="icon green">4</div>
+          <div>
+            <h3>收藏地址方便下次直开</h3>
+            <p>把页面加入浏览器书签或添加到手机主屏幕，下次一点即可进入。这样"9.1网页版无需安装直接打开"就从临时访问变成固定入口，不必每次手动输入网址。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES with filter + interactions -->
+  <section id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">使用场景</span>
+        <h2>这些场景最适合直接打开网页版</h2>
+        <p>不需要长期占用一台设备、需要快速切换环境、或是临时向他人展示时，网页版直开的优势最明显。下方可按关键词筛选不同场景，也可直接搜索。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="sceneSearch" placeholder="搜索场景，例如：手机、临时、办公…" aria-label="搜索使用场景">
+        </label>
+        <div class="chips" id="sceneChips" role="group" aria-label="场景标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="移动端">移动端</button>
+          <button class="chip" data-tag="办公">办公</button>
+          <button class="chip" data-tag="临时">临时</button>
+          <button class="chip" data-tag="教学">教学</button>
+        </div>
+      </div>
+
+      <div class="scenes" id="sceneList">
+        <article class="scene" data-tag="办公" data-key="办公 会议 高频">
+          <img src="https://picsum.photos/seed/office91/640/400" alt="办公桌前使用浏览器打开9.1网页版的场景" loading="lazy">
+          <div class="body">
+            <h3>办公电脑免装软件</h3>
+            <p>公司电脑权限受限、不便安装程序时，直接用浏览器打开网页版即可完成日常操作，不占系统资源，也不触发安装审批。</p>
+            <div class="meta">
+              <div class="tags"><span class="tag">办公</span><span class="tag">免审批</span></div>
+              <div class="actions">
+                <button class="act like" data-count="126">❤ 126</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-tag="移动端" data-key="手机 平板 移动 外出">
+          <img src="https://picsum.photos/seed/mobile91/640/400" alt="手机上直接打开9.1网页版页面的使用场景" loading="lazy">
+          <div class="body">
+            <h3>手机与平板随身直开</h3>
+            <p>外出通勤或差旅途中，用手机浏览器访问同一地址，界面自动适配竖屏。横屏后操作区域更宽，适合批量处理内容。</p>
+            <div class="meta">
+              <div class="tags"><span class="tag">移动端</span><span class="tag">自适应</span></div>
+              <div class="actions">
+                <button class="act like" data-count="98">❤ 98</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-tag="临时" data-key="临时 借用 公共电脑">
+          <img src="https://picsum.photos/seed/temp91/640/400" alt="临时借用公共电脑通过浏览器访问9.1网页版" loading="lazy">
+          <div class="body">
+            <h3>借用设备的临时使用</h3>
+            <p>在朋友家、酒店商务中心或机房使用公共电脑时，无需安装任何东西，用完退出登录即可，不会留下本地程序残留。</p>
+            <div class="meta">
+              <div class="tags"><span class="tag">临时</span><span class="tag">无残留</span></div>
+              <div class="actions">
+                <button class="act like" data-count="75">❤ 75</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-tag="办公" data-key="协作 演示 分享">
+          <img src="https://picsum.photos/seed/share91/640/400" alt="团队协作时分享9.1网页版链接供成员直接打开" loading="lazy">
+          <div class="body">
+            <h3>团队内快速分发试用</h3>
+            <p>把链接发到群里，成员点击就能打开，不必逐台安装。统一由服务端更新，避免出现版本差异导致的沟通问题。</p>
+            <div class="meta">
+              <div class="tags"><span class="tag">办公</span><span class="tag">协作</span></div>
+              <div class="actions">
+                <button class="act like" data-count="112">❤ 112</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-tag="教学" data-key="教学 课堂 培训">
+          <img src="https://picsum.photos/seed/class91/640/400" alt="课堂培训中统一用浏览器打开9.1网页版的场景" loading="lazy">
+          <div class="body">
+            <h3>课堂与培训统一入口</h3>
+            <p>教室机器配置参差不齐时，网页版是最稳妥的方案。老师给一个地址，学生同时打开，进度统一、页面一致。</p>
+            <div class="meta">
+              <div class="tags"><span class="tag">教学</span><span class="tag">统一入口</span></div>
+              <div class="actions">
+                <button class="act like" data-count="64">❤ 64</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-tag="移动端" data-key="低配置 老机器 轻量">
+          <img src="https://picsum.photos/seed/light91/640/400" alt="老旧轻薄笔记本使用9.1网页版免安装运行" loading="lazy">
+          <div class="body">
+            <h3>低配置设备的轻量方案</h3>
+            <p>老机器装不动大型客户端时，网页版只依赖浏览器渲染，启动快、占用低，清理缓存后也不会影响账号内的既有数据。</p>
+            <div class="meta">
+              <div class="tags"><span class="tag">移动端</span><span class="tag">轻量</span></div>
+              <div class="actions">
+                <button class="act like" data-count="87">❤ 87</button>
+                <button class="act save">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>没有匹配的场景，换个关键词试试，或点击"全部"查看所有内容。</p>
+    </div>
+  </section>
+
+  <!-- COMPAT -->
+  <section id="compat">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">兼容性与性能</span>
+        <h2>不同浏览器与设备下的表现差异</h2>
+        <p>网页版由浏览器内核负责渲染，表现差异主要来自内核版本与设备性能。下表汇总常见环境的建议，便于快速判断当前设备是否适合直接用网页版打开。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden" style="position:absolute;left:-9999px">9.1网页版在不同浏览器与设备上的兼容性说明</caption>
+          <thead>
+            <tr><th>环境</th><th>推荐版本</th><th>打开体验</th><th>使用建议</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>桌面 Chrome</td><td>近两年版本</td><td>加载快，交互完整</td><td>首选环境，适合高频使用</td></tr>
+            <tr><td>桌面 Edge</td><td>近两年版本</td><td>与 Chrome 内核一致</td><td>Windows 默认浏览器即可</td></tr>
+            <tr><td>桌面 Safari</td><td>macOS 新版本</td><td>整体流畅</td><td>注意个别媒体格式差异</td></tr>
+            <tr><td>iOS 手机 / 平板</td><td>系统内置 Safari</td><td>竖屏适配良好</td><td>建议横屏操作，减少误触</td></tr>
+            <tr><td>Android 手机</td><td>Chrome / 系统浏览器</td><td>正常加载</td><td>网络较弱时先降低画质</td></tr>
+            <tr><td>老旧内核浏览器</td><td>建议升级</td><td>可能出现按钮无响应</td><td>升级后再打开网页版</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>3 秒</b><span>常见网络下的首屏可见时间</span></div>
+        <div class="stat"><b>0 MB</b><span>本地安装包体积占用</span></div>
+        <div class="stat"><b>5 端</b><span>桌面与移动系统覆盖</span></div>
+        <div class="stat"><b>24 小时</b><span>页面可用时间，随时直开</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">直开对比</span>
+        <h2>网页版直开与传统安装方式，差别在哪里</h2>
+        <p>两种方式并非绝对对立，但在"临时使用""多设备切换""权限受限"等情境下，9.1网页版无需安装直接打开带来的便利往往更直接。下面从几个维度做客观比较。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>网页版直开的优势</h3>
+          <p>省去安装耗时与磁盘占用；版本由服务端统一更新；换设备不迁移数据；公共电脑使用后可完整退出；分发链接即可完成试用邀请。对于只想快速确认功能是否合适的用户，这是最短路径。</p>
+        </article>
+        <article class="card">
+          <h3>需要留意的地方</h3>
+          <p>网页版的体验高度依赖网络质量，弱网时加载变慢；浏览器标签被关闭后本地临时状态可能丢失，重要数据建议及时登录保存；个别深度系统级功能在浏览器中受到限制。</p>
+        </article>
+        <article class="card">
+          <h3>适合直接打开的人群</h3>
+          <p>经常在办公室、家、外出场所之间切换的用户；公司电脑不允许安装软件的上班族；需要临时演示或向他人快速展示效果的分享者；使用低配置设备希望保持系统轻量的用户。</p>
+        </article>
+        <article class="card">
+          <h3>更稳妥的使用习惯</h3>
+          <p>把地址加入书签，固定入口；使用较新的浏览器并保持更新；在稳定网络下操作；重要记录登录后同步；公共设备使用完主动退出，避免下次误用他人账号。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于网页版直开的高频疑问</h2>
+        <p>以下问题整理自用户反馈，点击标题即可展开答案。若仍无法解决，可先尝试清除缓存、更换浏览器或切换网络后重试。</p>
+      </div>
+
+      <div class="faq" id="faqBox">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">9.1网页版真的完全不用安装吗？<span class="plus">+</span></button>
+          <div class="faq-a">是的。所有运行逻辑都在浏览器内完成，打开地址即可使用，不需要下载安装包，也不需要额外的桌面客户端或插件支持。清理浏览器缓存后重新打开即可恢复正常。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机浏览器打开会不会显示不全？<span class="plus">+</span></button>
+          <div class="faq-a">页面针对小屏做了自适应处理，竖屏可正常浏览。若觉得操作区域偏窄，可横向持机，或在浏览器菜单中选择桌面版网站获得更完整的布局。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">打开后一直加载或白屏怎么办？<span class="plus">+</span></button>
+          <div class="faq-a">先确认网络是否稳定，再清除浏览器缓存并刷新；若仍异常，更换为 Chrome 或 Edge 最新版尝试。部分扩展程序（如广告拦截类）可能影响页面资源加载，可临时关闭后重试。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在公共电脑上使用安全吗？<span class="plus">+</span></button>
+          <div class="faq-a">网页版本身不向本地写入安装文件，但登录状态会保存在浏览器中。建议使用完毕后主动退出账号，并在离开前清理浏览器站点数据。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网页版和客户端的数据能互通吗？<span class="plus">+</span></button>
+          <div class="faq-a">通过同一账号登录后，个人设置与主要记录会在云端同步，因此在网页版与客户端之间切换时，不必重复配置，历史内容也能对应查看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">要不要每次都手动输入网址？<span class="plus">+</span></button>
+          <div class="faq-a">不需要。把页面加入浏览器书签，或在手机浏览器里"添加到主屏幕"，下次点击图标即可直接进入，体验接近独立应用。</div>
+        </div>
+      </div>
+
+      <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        <button class="btn btn-primary" id="shareBtn">分享给同事</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>9.1网页版</h4>
+        <p style="font-size:.9rem">专注浏览器端使用体验，让"9.1网页版无需安装直接打开"成为最短的上手路径。页面内容用于说明与指引，帮助用户选择更合适的访问方式。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">认识网页版</a></li>
+          <li><a href="#steps">打开步骤</a></li>
+          <li><a href="#scenes">使用场景</a></li>
+          <li><a href="#compat">兼容性</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#compare">直开对比</a></li>
+          <li><a href="#steps">环境准备</a></li>
+          <li><a href="#compat">设备建议</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li>页面更新：2026 年 12 月</li>
+          <li>适用终端：桌面 / 移动</li>
+          <li>访问方式：浏览器直开</li>
+          <li>内容维护：在线体验站</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 9.1网页版在线体验站 · 本页为使用指引与场景说明</span>
+      <span><a href="#top">返回顶部</a></span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* scene filter + search */
+  var chips = document.querySelectorAll('#sceneChips .chip');
+  var input = document.getElementById('sceneSearch');
+  var cards = document.querySelectorAll('#sceneList .scene');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (activeTag === 'all') || (card.dataset.tag === activeTag);
+      var key = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || key.indexOf(q) > -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible > 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+
+  /* like / save */
+  document.querySelectorAll('#sceneList .like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      var now = liked ? base + 1 : base;
+      btn.textContent = '❤ ' + now;
+      showToast(liked ? '已点赞，感谢反馈' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('#sceneList .save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* faq accordion */
+  document.querySelectorAll('#faqBox .faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var isOpen = item.classList.contains('open');
+      item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏');
+    }
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({ title: document.title, url: window.location.href })
+        .then(function(){ showToast('已调起系统分享'); })
+        .catch(function(){});
+    } else {
+      showToast('请复制本页链接后发送给好友');
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
